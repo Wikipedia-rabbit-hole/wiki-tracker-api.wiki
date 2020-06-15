@@ -1,0 +1,1 @@
+A collection of links and documents regarding the design of the Spring Boot/Neo4J integration for the Wikipedia Rabbit Hole application.
