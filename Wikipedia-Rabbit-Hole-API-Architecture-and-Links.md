@@ -1,1 +1,0 @@
-An overview of the Spring Boot/Neo4j integration for the Wikipedia Rabbit Hole application.
