@@ -1,1 +1,1 @@
-Welcome to the wiki-tracker-api wiki!
+https://github.com/Wikipedia-rabbit-hole/wiki-tracker-api/wiki/Links
